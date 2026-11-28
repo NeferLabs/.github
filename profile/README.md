@@ -7,4 +7,8 @@ We're making something awesome.
 
 Projects coming soon™.
 
+  <br><br>
+
+[![Request membership](https://img.shields.io/badge/REQUEST%20MEMBERSHIP-7ce244?style=for-the-badge)](https://tally.so/r/LDpoVv)
+
 </div>
