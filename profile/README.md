@@ -10,6 +10,24 @@
   <br><br>
 
 <div align="center">
+
+  <h2>About Nefer Labs</h2>
+
+A technology-forward organization focused on building innovative solutions for the future by leveraging cutting-edge technologies, research, and engineering talent.</p>
+
+  <h2>Our Mission</h2>
+
+  <h4>Defense & Engineering Technologies</h4>
+    <p>Research and development of firearms, defense technologies, advanced engineering systems, materials, and specialized hardware.</p>
+
+  <h4>Software & Computing Solutions</h4>
+    <p>Development of software solutions, operating systems, computing platforms, digital infrastructure, and advanced computing technologies.</p>
+
+  <h4>Consumer & Industrial Products</h4>
+    <p>Development of electronics, semiconductor technologies, display systems, land and water-based vehicles, consumer durables, and industrial products.</p>
+
+  <br><br>
+
 We're making something awesome.
 
 Projects coming soon™.
