@@ -40,6 +40,11 @@ Projects coming soon™.
 
   <br><hr>
 
+<p float="center">
+  <img src="https://raw.githubusercontent.com/NeferLabs/.github/refs/heads/main/assets/Nefer_Labs_Heavy_Industries_Logo_Q4_2026.png" alt="Nefer Labs Heavy Industries" width="49%">
+  <img src="https://raw.githubusercontent.com/NeferLabs/.github/refs/heads/main/assets/Nefer_Labs_Technologies_Logo_Q4_2026.png" alt="Nefer Labs Technologies" width="49%">
+</p>
+
   <sup>No technical experience? Many roles within our organization do not require programming knowledge or prior software development experience. We welcome applicants interested in administration, organizational management, recruitment, public relations, ethics and compliance, and operational coordination.</sup>
 
 </div>
