@@ -3,7 +3,7 @@
 </div>
 
 > [!IMPORTANT]
-> **Public announcement:**
+> **WE ARE RECRUITING!**
 >
 > We are in the early stages of building Nefer Labs and need [recruitment support](https://github.com/NeferLabs/roles/blob/main/roles/departments/hr/TALENT_ACQUISITION_SPECIALIST.md) to help us grow. If you are interested in joining our organization, please fill out the [membership request form](https://tally.so/r/LDpoVv).
 
@@ -11,9 +11,9 @@
 
 <div align="center">
 
-  <h2>About Nefer Labs</h2>
+  <h2>About Us</h2>
 
-A technology-forward organization focused on building innovative solutions for the future by leveraging cutting-edge technologies, research, and engineering talent.</p>
+Nefer Labs is a technology-forward organization focused on building innovative solutions for the future by leveraging cutting-edge technologies, research, and engineering talent.</p>
 
   <h2>Our Mission</h2>
 
